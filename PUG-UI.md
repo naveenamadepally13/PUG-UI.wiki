@@ -39,7 +39,7 @@ In order to develop APP we have followed below steps:
 4. Created JS file **index.js**. Index.js is the entry point for APP.
 5. Installed PUG: **npm install express --save**.
 6. Created views folder to store pug templates.
-7. Created static folder to store css and js files.
+7. Created public folder to store css and js files.
 
 **UI Design:**
 Login Page (index.pug):
@@ -48,18 +48,19 @@ Login page have two text boxes to enter email address and password of user. once
 Home Page (home.pug):
 Home page will allow user to save 3 image urls. Once user clicks on Submit button, urls will be stored in cookies and images will be again fetched from cookies and will be displayed on same page.
 
+All css classes are written inside public/css/styles.css file.
+
 **JavaScript Code:**
 **Index.js:**
+This is the entry file for performing get/post operations. Port number set is 7000. Once we hit http://localhost:7000/, index.pug file will be rendered as the default html page. This file contains post methods to store user's details and urls in cookies.
 
-
+home.js (static):
+This file will be loaded with home page and contains method to make AJAX request and pass user's details and entered URLS to server and set the cookie.
 
 **Input:**
 
 
 **Output:**
-
-
-**Validation:**
 
 
 **Contribution**
@@ -68,17 +69,21 @@ Home page will allow user to save 3 image urls. Once user clicks on Submit butto
 
 1.Setup the project repository.
 
-2.Implemented Update, delete and log methods
+2.Implemented methods to set and fetch cookies
 
-3.Documentation.
+3.Developed Home page 
+
+4.Documentation.
 
 **Neha Navgale - 19**
 
 1.Setup the APP and basic installations.
 
-2.Implemented add, read and list methods.
+2.Implemented logic to pass user's details between pages
 
-3.Documentation
+3.Developed Login (Index) page
+
+4.Documentation
 
 **Conclusion:**
 
