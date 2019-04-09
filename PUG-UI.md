@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to use PUG template to generate Server side HTML and store logged in user's details in cookies.
+The purpose of this assignment is to use PUG template engine to generate Server side HTML and also store data in cookies.
 
 ### Languages Used:
 
@@ -26,7 +26,7 @@ Node, Express
 
 ### Introduction:
 
-The APP will ask user to login and once login is successful, user can his details saved in cookies. 
+The APP will ask user to login and once login is successful, users details will be saved in cookie. User will be redirected to home page where he can save 3 image urls. Image urls will be saved in cookies and images will be fetched from cookie and will be displayed on the same home page.
 
 ### Design/Implementation:
 
@@ -36,9 +36,17 @@ In order to develop APP we have followed below steps:
 1. Verifies Node JS installation by checking version using command: **npm -v**
 2. Created new PUG-UI directory by using command: **npm init**. This will create package.json and package-lock.json
 3. Installed Express : **npm install express --save**. This dependency will be added in package
-6. Created two JS files **index.js**. Index.js is the entry point for APP.
+4. Created JS file **index.js**. Index.js is the entry point for APP.
+5. Installed PUG: **npm install express --save**.
+6. Created views folder to store pug templates.
+7. Created static folder to store css and js files.
 
 **UI Design:**
+Login Page:
+Login page have two text boxes to enter email address and password of user. once user click on Sign In button, user's email address and password will be stored in cookies and user will be redirected to home page.
+
+Home Page:
+
 
 
 **JavaScript Code:**
