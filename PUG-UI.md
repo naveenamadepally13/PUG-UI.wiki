@@ -42,19 +42,15 @@ In order to develop APP we have followed below steps:
 7. Created static folder to store css and js files.
 
 **UI Design:**
-Login Page:
+Login Page (index.pug):
 Login page have two text boxes to enter email address and password of user. once user click on Sign In button, user's email address and password will be stored in cookies and user will be redirected to home page.
 
-Home Page:
-
-
+Home Page (home.pug):
+Home page will allow user to save 3 image urls. Once user clicks on Submit button, urls will be stored in cookies and images will be again fetched from cookies and will be displayed on same page.
 
 **JavaScript Code:**
-
 **Index.js:**
 
-
-**Customer.js:**
 
 
 **Input:**
