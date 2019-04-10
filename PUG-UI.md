@@ -26,7 +26,7 @@ Node, Express
 
 ### Introduction:
 
-The APP will ask user to login and once login is successful, users details will be saved in cookie. User will be redirected to home page where he can save 3 image urls. Image urls will be saved in cookies once clicked on Get Cookies, stored cookies will be displayed on the page.
+The APP will ask user to login and once login is successful, users details will be saved in cookie. User will be redirected to home page where he add address. Address details will be saved in cookies against the user's email address. User will have the option to Get Cookies by clicking on link. Cookies will be displayed on page.
 
 ### Design/Implementation:
 
@@ -42,26 +42,48 @@ In order to develop APP we have followed below steps:
 7. Created public folder to store css and js files.
 
 **UI Design:**
-Login Page (index.pug):
+
+**Login Page (index.pug):**
+
 Login page have two text boxes to enter email address and password of user. once user click on Sign In button, user's email address and password will be stored in cookies and user will be redirected to home page.
 
-Home Page (home.pug):
-Home page will allow user to save 3 image urls. Once user clicks on Submit button, urls will be stored in cookies and images will be again fetched from cookies and will be displayed on same page.
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/login_page.png)
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/index_pug.png)
+
+**Home Page (home.pug):**
+
+Home page will allow user to save address. Once user clicks on Submit button, address will be stored in cookies and can be retrieved by clicking on Get Cookies link. 
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home.png)
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home_pug.png)
 
 All css classes are written inside public/css/styles.css file.
 
-**JavaScript Code:**
-**Index.js:**
-This is the entry file for performing get/post operations. Port number set is 7000. Once we hit http://localhost:7000/, index.pug file will be rendered as the default html page. This file contains post methods to store user's details and urls in cookies.
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/styles_css.png)
 
-home.js (static):
-This file will be loaded with home page and contains method to make AJAX request and pass user's details and entered URLS to server and set the cookie.
+**JavaScript Code:**
+
+**Index.js:**
+
+This is the entry file for performing get/post operations. Port number set is 7000. Once we hit http://localhost:7000/, index.pug file will be rendered as the default html page. This file contains post methods to store user's details and address in cookies.
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/index_js.png)
+
+**home.js:**
+
+This file will be loaded with home page and contains method to make AJAX request and pass user's details and address to server and set the cookie.
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home_js.png)
 
 **Input:**
 
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/input.png)
 
 **Output:**
 
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/output.png)
 
 **Contribution**
 
@@ -87,4 +109,4 @@ This file will be loaded with home page and contains method to make AJAX request
 
 **Conclusion:**
 
-While working on this assignment we learned about PUG, nodeJs, express
+While working on this assignment we learned about PUG template engine.
