@@ -38,8 +38,8 @@ In order to develop APP we have followed below steps:
 3. Installed Express : **npm install express --save**. This dependency will be added in package
 4. Created JS file **index.js**. Index.js is the entry point for APP.
 5. Installed PUG: **npm install express --save**.
-6. Created views folder to store pug templates.
-7. Created public folder to store css and js files.
+6. Created **views** folder to store pug templates.
+7. Created **public** folder to store css and js files.
 
 **UI Design:**
 
@@ -71,7 +71,7 @@ This is the entry file for performing get/post operations. Port number set is 70
 
 ![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/index_js.png)
 
-**home.js:**
+**Home.js:**
 
 This file will be loaded with home page and contains method to make AJAX request and pass user's details and address to server and set the cookie.
 
