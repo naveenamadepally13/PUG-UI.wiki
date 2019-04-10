@@ -26,7 +26,7 @@ Node, Express
 
 ### Introduction:
 
-The APP will ask user to login and once login is successful, users details will be saved in cookie. User will be redirected to home page where he can save 3 image urls. Image urls will be saved in cookies and images will be fetched from cookie and will be displayed on the same home page.
+The APP will ask user to login and once login is successful, users details will be saved in cookie. User will be redirected to home page where he can save 3 image urls. Image urls will be saved in cookies once clicked on Get Cookies, stored cookies will be displayed on the page.
 
 ### Design/Implementation:
 
