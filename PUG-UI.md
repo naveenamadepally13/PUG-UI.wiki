@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to use PUG template engine to generate Server side HTML and also store data in cookies.
+The purpose of this assignment is to use PUG template engine to generate server side HTML and also store data in cookies.
 
 ### Languages Used:
 
@@ -26,7 +26,7 @@ Node, Express
 
 ### Introduction:
 
-The APP will ask user to login and once login is successful, users details will be saved in cookie. User will be redirected to home page where he add address. Address details will be saved in cookies against the user's email address. User will have the option to Get Cookies by clicking on link. Cookies will be displayed on page.
+The APP will ask user to login and once login is successful, users details will be saved in cookies and will be redirected to home page. Home page will have a feature to add Address which will be saved in cookies against the user's email address. User will have the option to Get Cookies by clicking on link. Cookies will be displayed on page.
 
 ### Design/Implementation:
 
@@ -45,7 +45,7 @@ In order to develop APP we have followed below steps:
 
 **Login Page (index.pug):**
 
-Login page have two text boxes to enter email address and password of user. once user click on Sign In button, user's email address and password will be stored in cookies and user will be redirected to home page.
+Login page is created using PUG template engine. This will generate the html in server side and send the html page to client when requested. Login page have two text boxes to enter email address and password of user. Once user click on Sign In button, user's email address and password will be stored in cookies and user will be redirected to home page.
 
 ![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/login_page.png)
 
@@ -53,7 +53,7 @@ Login page have two text boxes to enter email address and password of user. once
 
 **Home Page (home.pug):**
 
-Home page will allow user to save address. Once user clicks on Submit button, address will be stored in cookies and can be retrieved by clicking on Get Cookies link. 
+Home page is created using PUG template engine. Home page will allow user to save address. Once user clicks on Submit button, address will be stored in cookies and can be retrieved by clicking on Get Cookies link. 
 
 ![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home.png)
 
@@ -67,7 +67,7 @@ All css classes are written inside public/css/styles.css file.
 
 **Index.js:**
 
-This is the entry file for performing get/post operations. Port number set is 7000. Once we hit http://localhost:7000/, index.pug file will be rendered as the default html page. This file contains post methods to store user's details and address in cookies.
+This is the entry file for performing get/post operations. Port number set is 7000. Once we hit http://localhost:7000/, index.pug file will be rendered as the default html page. This file also contains post methods to store user's details and address in cookies.
 
 ![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/index_js.png)
 
