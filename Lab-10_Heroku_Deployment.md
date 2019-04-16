@@ -28,28 +28,52 @@ Node, Express, Heroku Cli
 
 We have followed below steps to deploy app on Heroku:
 
-Created an Heroku Account and created a new app in the Heroku
+**Step 1**: Created an Heroku Account and created a new app in the Heroku
 
-Step 1: Installed Heroku CLI using command npm i -g heroku
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/heroku_app1.png)
 
-Step 2: In the root folder of app, created Procfile and added below line 
-web: node index.js
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/heroku_app.png)
 
-Step 3: Logging into the heroku account by using command 'heroku login' from Terminal
+**Step 2**: Installed Heroku CLI using command **npm i -g heroku**
 
-Step 4: Initialized project to git repo using the following command: git init
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/heroku_install.png)
 
-Step 5: Used command 'heroku create'. This will create a random name for application
+**Step 3**: In the root folder of app, created Procfile and added below line 
+**web: node index.js**
 
-Step 6: Used below commands to add all the changes to the Heroku platform.
-git add .
-git commit -m "First node app deploy"
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/procfile.png)
 
-Step 7: Push the changes to the server
-git push heroku master
+**Step 4**: Logging into the heroku account by using command '**heroku login**' from Terminal
 
-Step 8: heroku open. This command will open deployed app: https://blooming-beyond-39981.herokuapp.com/
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/login_cmd.png)
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/logged_in.png)
+
+**Step 5**: Initialized project to git repo using the following command: **git init**
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/heroku_git.png)
+
+**Step 6**: Used command '**heroku create**'. This will create a random name for application
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/heroku_git.png)
+
+**Step 7**: Used below commands to add all the changes to the Heroku platform.
+**git add .**
+**git commit -m "First node app deploy"**
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/git_push.png)
+
+**Step 8**: Push the changes to the server
+**git push heroku master**
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/git_push.png)
+
+**Step 9**: Used **heroku open**. This command will open deployed app: https://blooming-beyond-39981.herokuapp.com/
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/open_cmd.png)
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/deployed%20app.png)
 
 **Conclusion:**
 
-While working on this assignment we learned about PUG template engine.
+While working on this assignment we learned deployment process on cloud platform
