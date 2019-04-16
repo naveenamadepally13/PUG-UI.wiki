@@ -74,6 +74,16 @@ We have followed below steps to deploy app on Heroku:
 
 ![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/deployed%20app.png)
 
+**Output:**
+
+**Login Page:**
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/login_page.png)
+
+**Home page:**
+
+![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Lab-10_Screenshots/home_page.png)
+
 **Conclusion:**
 
 While working on this assignment we learned deployment process on cloud platform
