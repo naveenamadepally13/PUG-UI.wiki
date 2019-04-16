@@ -1,4 +1,4 @@
-# Lab 9 Assignment
+# Lab 10 Assignment
 
 ### Team: 3-2
 
@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to use PUG template engine to generate server side HTML and also store data in cookies.
+The purpose of this assignment is to deploy application on Heroku cloud platform as a service.
 
 ### Languages Used:
 
@@ -22,90 +22,33 @@ WebStorm, GitHub
 
 ### Framework Used:
 
-Node, Express
+Node, Express, Heroku Cli
 
-### Introduction:
+### Deployment:
 
-The APP will ask user to login and once login is successful, users details will be saved in cookies and will be redirected to home page. Home page will have a feature to add Address which will be saved in cookies against the user's email address. User will have the option to Get Cookies by clicking on link. Cookies will be displayed on page.
+We have followed below steps to deploy app on Heroku:
 
-### Design/Implementation:
+Created an Heroku Account and created a new app in the Heroku
 
-**Develop APP using Express framework:**
+Step 1: Installed Heroku CLI using command npm i -g heroku
 
-In order to develop APP we have followed below steps:
-1. Verifies Node JS installation by checking version using command: **npm -v**
-2. Created new PUG-UI directory by using command: **npm init**. This will create package.json and package-lock.json
-3. Installed Express : **npm install express --save**. This dependency will be added in package
-4. Created JS file **index.js**. Index.js is the entry point for APP.
-5. Installed PUG: **npm install express --save**.
-6. Created **views** folder to store pug templates.
-7. Created **public** folder to store css and js files.
+Step 2: In the root folder of app, created Procfile and added below line 
+web: node index.js
 
-**UI Design:**
+Step 3: Logging into the heroku account by using command 'heroku login' from Terminal
 
-**Login Page (index.pug):**
+Step 4: Initialized project to git repo using the following command: git init
 
-Login page is created using PUG template engine. This will generate the html in server side and send the html page to client when requested. Login page have two text boxes to enter email address and password of user. Once user click on Sign In button, user's email address and password will be stored in cookies and user will be redirected to home page.
+Step 5: Used command 'heroku create'. This will create a random name for application
 
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/login_page.png)
+Step 6: Used below commands to add all the changes to the Heroku platform.
+git add .
+git commit -m "First node app deploy"
 
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/index_pug.png)
+Step 7: Push the changes to the server
+git push heroku master
 
-**Home Page (home.pug):**
-
-Home page is created using PUG template engine. Home page will allow user to save address. Once user clicks on Submit button, address will be stored in cookies and can be retrieved by clicking on Get Cookies link. 
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home.png)
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home_pug.png)
-
-All css classes are written inside public/css/styles.css file.
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/styles_css.png)
-
-**JavaScript Code:**
-
-**Index.js:**
-
-This is the entry file for performing get/post operations. Port number set is 7000. Once we hit http://localhost:7000/, index.pug file will be rendered as the default html page. This file also contains post methods to store user's details and address in cookies.
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/index_js.png)
-
-**Home.js:**
-
-This file will be loaded with home page and contains method to make AJAX request and pass user's details and address to server and set the cookie.
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/home_js.png)
-
-**Input:**
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/input.png)
-
-**Output:**
-
-![](https://github.com/naveenamadepally13/PUG-UI/blob/master/Screenshots/output.png)
-
-**Contribution**
-
-**Naveena Madepally -17**
-
-1.Setup the project repository.
-
-2.Implemented methods to set and fetch cookies
-
-3.Developed Home page 
-
-4.Documentation.
-
-**Neha Navgale - 19**
-
-1.Setup the APP and basic installations.
-
-2.Implemented logic to pass user's details between pages
-
-3.Developed Login (Index) page
-
-4.Documentation
+Step 8: heroku open. This command will open deployed app: https://blooming-beyond-39981.herokuapp.com/
 
 **Conclusion:**
 
